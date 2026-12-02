@@ -18,3 +18,9 @@ Notes, quiz answers and progress are stored locally in the browser when allowed.
 
 ## Maintain
 Edit content.js to change page notes, questions and chapter mappings; app.js for interaction; style.css for visual theme. Page images are numbered 01–32. Test locally using `python -m http.server 8000` and open `http://localhost:8000`.
+
+## Version 1.1 - MC@PolyCC theme
+Purple, coral, mint and pink accents matched to the supplied course screenshot. Original page artwork and learning functionality unchanged.
+
+## v1.2 Moodle Match
+Exact screenshot palette; light header, pink active chapter, coral progress panel, responsive tabs. Original pages and JavaScript unchanged.
