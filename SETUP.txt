@@ -1,0 +1,4 @@
+1. Apps Script: use APPS-SCRIPT-PATCH.txt (rename old doPost first), OR replace entire Code.gs with supplied Code.gs. Do not do both. Save; Deploy > Manage deployments > Edit > New version > Deploy. Keep /exec URL unchanged. Do not rerun setup.
+2. Push only six HTML/JS files plus vault05-auth.js (7 total: five HTML, two JS). Keep existing assets, CSS, evaluator. Do not push Code.gs or TXT files.
+3. Test login with TEST001 and assigned code. Invalid codes must fail. Attempt all four components; review and submit. Verify Test_Attempts and Overall_Results.
+4. Old anonymous practice records are not imported; each registration number gets its own browser storage. Sign-out does not erase data. Use private device. Microphone may require new tab. Practice estimates only.
